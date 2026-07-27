@@ -1,0 +1,15 @@
+{
+  "name": "project_management_tool",
+  "version": "1.0.0",
+  "description": "Project Management Tool using Node.js, Express.js and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Harisha Sasikumar",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.18.1"
+  }
+}

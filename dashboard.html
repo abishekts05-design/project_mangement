@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+    <h1>Project Dashboard</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+    </nav>
+
+</header>
+
+<main>
+
+    <section class="project-section">
+
+        <h2>Create Project</h2>
+
+        <input
+            type="text"
+            id="projectName"
+            placeholder="Project Name"
+        >
+
+        <textarea
+            id="description"
+            placeholder="Project Description"
+        ></textarea>
+
+        <input
+            type="text"
+            id="createdBy"
+            placeholder="Created By"
+        >
+
+        <button onclick="createProject()">
+            Create Project
+        </button>
+
+    </section>
+
+    <section class="task-section">
+
+        <h2>Create Task</h2>
+
+        <input
+            type="text"
+            id="taskProject"
+            placeholder="Project Name"
+        >
+
+        <input
+            type="text"
+            id="taskName"
+            placeholder="Task Name"
+        >
+
+        <input
+            type="text"
+            id="assignedTo"
+            placeholder="Assign To"
+        >
+
+        <button onclick="createTask()">
+            Create Task
+        </button>
+
+    </section>
+
+    <section class="project-list">
+
+        <h2>Projects</h2>
+
+        <div id="projects"></div>
+
+    </section>
+
+    <section class="task-list">
+
+        <h2>Tasks</h2>
+
+        <div id="tasks"></div>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
